@@ -4,4 +4,4 @@ This wiki includes a basic overview of National Instruments DAQmx and the Python
 
 Information about each respective section can be found on their own pages in the wiki, linked below:
 * [DAQ information](https://github.com/LiamCrowley/CWRU-SurfaceScience/wiki/DAQs-and-nidaqmx)
-* [matplotlub animations](https://github.com/LiamCrowley/CWRU-SurfaceScience/wiki/Matplotlib-and-animations)
+* [Matplotlub animations](https://github.com/LiamCrowley/CWRU-SurfaceScience/wiki/Matplotlib-and-animations)
