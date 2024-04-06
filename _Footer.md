@@ -1,1 +1,1 @@
-Feel free to direct any questions or suggestions to [lsc57@case.edu](mailto:lsc57@case.edu)
+Feel free to direct any questions or suggestions to [maddiesgithubaddress@gmail.com](mailto:maddiesgithubaddress@gmail.com)
